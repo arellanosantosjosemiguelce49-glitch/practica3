@@ -544,9 +544,7 @@ git add archivo3.md && git commit -m "agrega archivo3"
 
 ![Final: rama final con tres commits](imagenes/F01_rama_final.png)
 
-> **Pendiente:** pasos 2 al 5 del Final (conflicto con otra rama, uso de `stash`, Pull Request fusionado y etiqueta `v1.1`). Agregarlos aquí con sus capturas cuando estén hechos, o borrar esta sección si no se entrega.
 
----
 
 ## Conclusiones
 
